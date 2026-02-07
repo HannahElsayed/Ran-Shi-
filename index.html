@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ran-Shi Restaurant</title>
+<link rel="stylesheet" href="style.css">  <!-- 
+<link rel="stylesheet" href="frame-work.css"> -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Irish+Grover&family=Lora:ital,wght@0,400..700;1,400..700&family=SUSE+Mono:ital,wght@0,100..800;1,100..800&family=Stalinist+One&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kosugi+Maru&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script>
+function updateDateTime() {
+    const now = new Date();
+
+    const date = now.toLocaleDateString();
+    const time = now.toLocaleTimeString();
+
+    document.getElementById("date-time").innerHTML = 
+        'Date '+ date + ' Time ' + time;
+}
+
+setInterval(updateDateTime, 1000); 
+updateDateTime(); 
+</script>
+</head>
+<body>
+<nav>
+<div class="nav-bar"> 
+
+<h1 class="font">Ran-Shi</h1>
+
+<ul>
+<div class="nav-bar1 center1">
+    <li class="head"><a href="index.html" class="nav-hover">HOME</a></li>
+<li class="head"><a href="About-us.html" class="nav-hover">ABOUT-US</a></li>
+<li class="head"><a href="Menu.html"  class="nav-hover">MENU</a></li>
+<li class="head" ><a href="Reviews.html"  class="nav-hover">REVIEWS</a></li>
+</div>
+
+<div class="nav-bar2 right">
+<li class="head"><a href="Reservation.html"  class="nav-hover">RESERVATION</a></li>
+<li class="head"><button  class="contact-us "><a href="#contact-us">CONTACT-US</a></button>
+</li">
+</div>
+</ul>
+
+</div>
+</nav> 
+<header>
+<div class="header-content">
+<div class="title">   
+<h2 class="hero-title">Authentic Japanese RestaurantR</h2>
+</div> 
+<p class="hero-subtitle">Where authentic Japanese flavors meet modern dining in a unique experience.
+</p>
+<button class="Order-Now"><a href="Reservation.html">Order-Now</a></button>
+<button  class="menu"><a href="Menu.html">Menu<span class="animation">➝</span></a></button></div>
+</header>
+
+
+
+<section>
+    <div class="best-dishes">
+<h2 class="center fs-40">Today's Special</h2>
+<div class="content2">
+<div class="card">
+    <img src="imgs/sushi.jpg" alt="" width="300" height="250">
+    <div class="rate">  
+     <h3 class="dish-name">Sushi Rolls</h3>
+        <div class="stars">★★★★☆</div></div> 
+    <p class="desc">Experience the art of sushi with our fresh, hand-crafted rolls. From classic California to special chef creations, each bite bursts with flavor and quality.</p>
+  <span class="price">$10.99</span></div>
+ <div class="card">
+    <img src="imgs/food13.jpg" alt=""width="300" height="250"> 
+    <div class="rate">
+    <h3 class="dish-name">Tempura & Side Dishes</h3>
+   <div class="stars">★★★★☆</div></div>
+    <p class="desc">Light, crispy, and irresistible. Our tempura and side dishes complement your main meal perfectly, adding texture and flavor to every bite.</p>
+    <span class="price">$8.75</span>
+</div>
+ <div class="card">
+    <img src="imgs/desert1.jpg " alt="" width="300" height="250">
+    <div class="rate"> 
+    <h3 class="dish-name">Japanese Desserts</h3> 
+    <div class="stars">★★★★★</div></div>
+ <p class="desc"> Delight your sweet tooth with our delicate Japanese desserts. From matcha-flavored treats to mochi, each dessert is a perfect ending to your meal.</p>
+    <span class="price">$6.00</span>
+   
+</div>
+ <div class="card">
+    <img src="imgs/food7.jpg" alt=""width="300" height="250"> 
+    <div class="rate">
+    <h3 class="dish-name">Tempura & Side Dishes</h3>
+        <div class="stars">★★★★★</div></div>    <p class="desc">Light, crispy, and irresistible. Our tempura and side dishes complement your main meal perfectly, adding texture and flavor to every bite.</p>
+    <span class="price">$8.75</span>
+</div>
+</div>
+</div>
+
+</section>
+
+
+
+<section class="about">
+<div class="content w-full">
+<div class="d-flex">
+<img src="imgs/rest.jpg" alt="">
+<div class="content-img1">
+  <h2>The Ran-Shi Experience</h2>
+  <p>Whether it’s a quiet dinner, a gathering with friends, or a celebration, 
+     Ran-Shi is the perfect place to enjoy Japan’s rich culinary heritage.</p>
+  <a href="About-us.html" class="btn-about">
+    About Us
+    <span  class="animation">➝</span>
+</a>
+</div> 
+</div></div>
+</section>
+
+<section class="gallery">
+        <div class=" d-inflex"> 
+</div>
+    <h2 class="center fs-40">Our Gallery</h2>
+    <div class=" d-inflex">
+<div class=" gallery-width "> 
+<img src="imgs/food19.jpg" alt="" width="250" height="300">
+<img src="imgs/food12.jpg" alt="" width="250" height="300">
+<img src="imgs/food22.jpg" alt="" width="200" height="300">
+<img src="imgs/food21.jpg" alt="" width="300" height="300">
+<img src="imgs/food15.jpg" alt="" width="300 " height="300">
+<img src="imgs/food16.jpg" alt="" width="200" height="300">
+<img src="imgs/food20.jpg" alt="" width="300" height="300">
+<img src="imgs/food11.jpg" alt="" width="200 " height="300">
+
+</div> 
+</div>
+</section> <section><div id="date-time"></div></section>
+
+<footer class="last-content d-inflex">
+<div class="f-container">
+    <div class="card1">
+<h1 class="font c-black">Ran-Shi</h1>
+<span>Jappanies Restaurant</span>
+</div>
+<div class="card1">
+<h3>ABOUT US</h3>
+<p>We are a Japanese restaurant serving fresh, authentic dishes made with premium ingredients. Your perfect spot for sushi, ramen, and traditional flavors.  </p>
+
+</div >
+<div class="card1">
+<h3 id="contact-us">CONTACT US</h3>
+<p >
+<i class="fa-solid fa-phone"></i> +91 9999 9999 9999
+</p>
+<p ><i class="fa-solid fa-unlock"></i> Open-Close:09:00-21:00</p>
+<p > 
+    <i class="fa-regular fa-envelope"></i>Ran-shi250@gmail.com</p></div>
+</div>
+<div class="f-container">
+    <div class="card1 edit">
+        <h3>NEWSLWTTER</h3>
+<textarea name="mail" id="mailHome" placeholder="Type your Email"></textarea>
+<button class="submit">Submit</button>
+</div>
+<div class="card1">
+<h3>Follow us in Social media</h3>
+<p class="links-social">
+   
+   <a href="https://www.facebook.com/">
+    <i class="fa-brands fa-facebook"></i>
+</a>
+<a href="https://www.twitter.com/">
+    <i class="fa-brands fa-twitter"></i>
+</a>
+<a href="https://www.instagram.com">
+    <i class="fa-brands fa-instagram"></i>
+</a>
+<a href="https://www.snapchat.com"><i class="fa-brands fa-snapchat"></i></a> 
+<a href="https://www.google.com/business"><i class="fa-brands fa-google"></i></a></p>
+
+</div >
+
+</div>
+<div class="f-container">
+<div class="card1">
+    <h3>Secure Payment</h3>
+     <p >
+<i  class="fa-brands fa-cc-visa payment"></i>
+<i class="fa-brands fa-cc-paypal payment"></i><i class="fa-brands fa-cc-apple-pay payment"></i>
+<i class="fa-solid fa-credit-card payment"></i></p>
+</div>
+<div class="card1 map">
+<h3 class="location">Our-Location</h3>
+<p><img src="imgs/Assam Laksa @ Joo Hooi Cafe 475 Jalan Penang, George Town - courtesy of hungrygowhere_com.jpeg" alt="Our-map" height="150" width="200" >  </p>
+
+</div >
+
+</div>
+</footer>
+</body>
+</html>

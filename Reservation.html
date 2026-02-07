@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ran-Shi Restaurant</title>
+<link rel="stylesheet" href="style.css">  <!-- 
+<link rel="stylesheet" href="frame-work.css"> -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Irish+Grover&family=Lora:ital,wght@0,400..700;1,400..700&family=SUSE+Mono:ital,wght@0,100..800;1,100..800&family=Stalinist+One&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kosugi+Maru&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+:root {
+    --red-color: #7c0303;
+    --red-alt-color: #70120c;
+    --white-color: #ffffff;
+    --grey-color: #888;
+}
+
+
+/* BODY AND FORM CONTAINER */
+body {
+    box-sizing: border-box;
+    margin: 0;
+    font-family: 'Kosugi Maru', sans-serif;
+    padding: 0;
+    color: #fbeecc;
+    background-color: black;
+}
+
+.contact {
+    width: 500px; /* back to original width */
+    text-align: center;
+    margin: 30px auto;
+    background: var(--red-alt-color);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 5px 5px 16px grey;
+}
+
+.contact h2 {
+    margin-bottom: 45px;
+    font-size: 45px;
+    color: #fbeecc;
+    margin-top: 5px;
+}
+
+/* FORM ELEMENTS */
+.group {
+    margin-bottom: 25px;
+}
+
+.text {
+    width: 95%; /* input width inside form */
+    padding: 15px;
+    font-size: 18px;
+    border-radius: 20px;
+    outline: none;
+    box-shadow: 3px 5px 16px grey;
+    border: none;
+    display: block;
+    margin-top: 10px;
+}
+
+.text::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* MEAL SELECTION ROW */
+.meal-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+.text {
+    color: black;          /* typed text black */
+    background-color: #fbeecc; /* optional for better readability */
+}
+
+.text::placeholder {
+    color: rgba(0,0,0,0.5); /* placeholder gray */
+}
+
+#summaryContent {
+    text-align: left;
+    color: rgb(0, 0, 0);
+    width: 100%;
+}
+
+#summaryContent ul {
+    list-style: none;
+    padding: 0;
+}
+
+#summaryContent li {
+    padding: 5px 0;
+    font-size: 16px;
+}
+
+.contact.summary {
+    width: 70%; /* wider summary */
+}
+
+.qty {
+    width: 40px;
+    height: 30px;
+    border-radius: 10px;
+    border: none;
+    text-align: center;
+    font-size: 16px;
+}
+
+
+.button2 {
+    font-family: 'Kosugi Maru', sans-serif;
+    padding: 12px 35px;
+    font-size: 18px;
+    background-color: var(--red-alt-color);
+    color: #fbeecc;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+li{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+button:hover {
+    background-color: #fbeecc;
+    color: var(--red-color);
+}
+
+.order-btn {
+    margin-top: 20px;
+}
+
+/* DATE FIELD */
+#date {
+    width: 90%;
+}
+#customer,#review {
+    color:#fbeecc;
+    margin-top: 0px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    color: black;
+}
+.text::placeholder {
+    color: rgba(0, 0, 0, 0.5); /* placeholder stays gray-ish */
+}
+th, td {
+    padding: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.711);
+    text-align: center;
+}
+
+th {
+    background-color: var(--red-alt-color);
+}
+
+tr:nth-child(even) {
+    background-color:  #fbeecc;
+}
+#review.Order{
+    color: black;
+}
+#b3{
+    color: black;
+}
+#b3:hover{
+    background-color: #fbeecc;
+    color: var(--red-alt-color);
+}
+   
+</style>
+</head>
+<body>
+
+<nav>
+<div class="nav-bar"> 
+
+<h1 class="font">Ran-Shi</h1>
+
+<ul>
+<div class="nav-bar1 center1">
+    <li><a href="index.html" class="nav-hover">HOME</a></li>
+<li><a href="About-us.html" class="nav-hover">ABOUT-US</a></li>
+<li><a href="Menu.html"  class="nav-hover">MENU</a></li>
+<li><a href="Reviews.html"  class="nav-hover">REVIEWS</a></li>
+</div>
+
+<div class="nav-bar2 right">
+<li><a href="Reservation.html"  class="nav-hover">RESERVATION</a></li>
+<li><button  class="contact-us "><a href="index.html#contact-us">CONTACT-US</a></button>
+</li>
+</div>
+</ul>
+
+</div>
+</nav> 
+
+<!-- ===== STEP 1: Customer Info ===== -->
+<div class="contact" id="step1">
+    <h2 class="Order" id="customer">Customer Info</h2>
+    <div class="group"><input class="text" id="fullname" placeholder="Full Name"></div>
+    <div class="group"><input class="text" id="email" placeholder="Email"></div>
+    <div class="group"><input class="text" id="phone" placeholder="Phone"></div>
+    <div class="group"><input class="text" id="address" placeholder="Address"></div>
+    <div class="order-btn">
+        <button class="button2" onclick="goToStep2()">Next</button>
+    </div>
+</div>
+
+<!-- ===== STEP 2: Order Details ===== -->
+<div class="contact" id="step2" style="display:none;">
+    <h2 class="Order">Order Details</h2>
+
+    <div class="group">
+        <h3>Meals</h3>
+        <div class="meal-row">
+            <input type="checkbox" class="meal" data-name="Sushi Rolls" data-price="59">
+            Sushi Rolls ($59)
+            <input type="number" class="qty" min="1" value="1">
+        </div>
+        <div class="meal-row">
+            <input type="checkbox" class="meal" data-name="Chicken Ramen" data-price="22">
+            Chicken Ramen ($22)
+            <input type="number" class="qty" min="1" value="1">
+        </div>
+        <div class="meal-row">
+            <input type="checkbox" class="meal" data-name="Shrimp Tempura" data-price="77">
+            Shrimp Tempura ($77)
+            <input type="number" class="qty" min="1" value="1">
+        </div>
+        <div class="meal-row">
+            <input type="checkbox" class="meal" data-name="Dorayaki" data-price="43">
+            Dorayaki ($43)
+            <input type="number" class="qty" min="1" value="1">
+        </div>
+        <div class="meal-row">
+            <input type="checkbox" class="meal" data-name="Anmitsu" data-price="36">
+            Anmitsu ($36)
+            <input type="number" class="qty" min="1" value="1">
+        </div>
+        <div class="meal-row">
+            <input type="checkbox" class="meal" data-name="Japanese Desserts" data-price="45">
+            Japanese Desserts ($45)
+            <input type="number" class="qty" min="1" value="1">
+        </div>
+    </div>
+
+    <div class="group">
+        <h3>Order Type</h3>
+        <select id="orderType" class="text">
+            <option value="">Select</option>
+            <option value="Dine-In">Dine-In</option>
+            <option value="Take-Out">Take-Out</option>
+        </select>
+    </div>
+
+    <!-- Reservation details (only required for Dine-In) -->
+    <div id="reservationFields">
+        <div class="group">
+            <h3>Number of Seats</h3>
+            <select id="NoOfSeats" class="text">
+                <option value="">Select</option>
+                <option>1</option><option>2</option><option>3</option>
+                <option>4</option><option>5</option><option>6</option>
+                <option>7</option><option>8</option><option>9</option>
+                <option>10</option><option>11</option><option>12</option>
+            </select>
+        </div>
+
+        <div class="group">
+            <h3>Dining Section</h3>
+            <select id="diningSection" class="text">
+                <option value="">Select</option>
+                <option value="Luxury">Luxury</option>
+                <option value="Economy">Economy</option>
+            </select>
+        </div>
+
+        <div class="group">
+            <h3>Reservation Date</h3>
+            <input type="date" id="date" class="text">
+        </div>
+
+        <div class="group">
+            <h3>Reservation Time</h3>
+            <select id="hour" class="text">
+                <option value="">Hour</option>
+                <option>12</option><option>1</option><option>2</option>
+                <option>3</option><option>4</option><option>5</option>
+                <option>6</option><option>7</option><option>8</option>
+                <option>9</option><option>10</option><option>11</option>
+            </select>
+            <select id="ampm" class="text">
+                <option value="">AM / PM</option>
+                <option>AM</option>
+                <option>PM</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="order-btn">
+        <button class="button2" onclick="showSummary()">Review Order</button>
+    </div>
+</div>
+
+<!-- ===== STEP 3: Summary ===== -->
+<div class="contact" id="summary" style="display:none;">
+    <h2 class="Order" id="review">Order Review</h2>
+    <div id="summaryContent"></div>
+    <div class="order-btn">
+        <button id="b3" class="button2" onclick="confirmOrder()">Confirm Order</button>
+    </div>
+</div>
+
+<script>
+const fullname = document.getElementById("fullname");
+const email = document.getElementById("email");
+const phone = document.getElementById("phone");
+const address = document.getElementById("address");
+const orderTypeSelect = document.getElementById("orderType");
+const reservationFields = document.getElementById("reservationFields");
+
+function goToStep2() {
+    if (!fullname.value || !email.value || !phone.value || !address.value) {
+        alert("Complete all customer info fields");
+        return;
+    }
+    document.getElementById("step1").style.display = "none";
+    document.getElementById("step2").style.display = "block";
+}
+
+// Hide reservation fields if Take-Out selected
+orderTypeSelect.addEventListener('change', () => {
+    if (orderTypeSelect.value === "Take-Out") {
+        reservationFields.style.display = "none";
+    } else {
+        reservationFields.style.display = "block";
+    }
+});
+
+function formatDate(dateStr) {
+    const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+    const dateObj = new Date(dateStr);
+    return dateObj.toLocaleDateString('en-US', options);
+}
+function showSummary() {
+    const meals = document.querySelectorAll(".meal");
+    let mealDetails = "";
+    let total = 0;
+    let hasMeal = false;
+
+    meals.forEach((meal) => {
+        if (meal.checked) {
+            hasMeal = true;
+            const mealRow = meal.parentElement;
+            const qtyInput = mealRow.querySelector(".qty");
+            const qty = Number(qtyInput.value);
+
+            const name = meal.dataset.name;
+            const price = Number(meal.dataset.price);
+            const cost = price * qty;
+            total += cost;
+            mealDetails += `<li>${name} × ${qty} = <b>${cost}$</b></li>`;
+        }
+    });
+
+    if (!hasMeal) {
+        alert("Select at least one meal");
+        return;
+    }
+
+    const orderType = orderTypeSelect.value;
+    if (!orderType) {
+        alert("Select Order Type");
+        return;
+    }
+
+    let seats = "";
+    let diningSection = "";
+    let date = "";
+    let hour = "";
+    let ampm = "";
+
+    if (orderType === "Dine-In") {
+        seats = document.getElementById("NoOfSeats").value;
+        diningSection = document.getElementById("diningSection").value;
+        date = document.getElementById("date").value;
+        hour = document.getElementById("hour").value;
+        ampm = document.getElementById("ampm").value;
+
+        if (!seats || !diningSection || !date || !hour || !ampm) {
+            alert("Complete all reservation details for Dine-In");
+            return;
+        }
+    }
+
+    const formattedDate = date ? formatDate(date) : "-";
+
+  document.getElementById("summaryContent").innerHTML = `
+    <h3>Customer Information</h3>
+    <table>
+        <tr>
+            <th>Name</th>
+            <td>${fullname.value}</td>
+        </tr>
+        <tr>
+            <th>Phone</th>
+            <td>${phone.value}</td>
+        </tr>
+        <tr>
+            <th>Order Type</th>
+            <td>${orderType}</td>
+        </tr>
+        ${orderType === "Dine-In" ? `
+        <tr>
+            <th>Seats</th>
+            <td>${seats}</td>
+        </tr>
+        <tr>
+            <th>Dining Section</th>
+            <td>${diningSection}</td>
+        </tr>
+        <tr>
+            <th>Reservation Date</th>
+            <td>${formattedDate}</td>
+        </tr>
+        <tr>
+            <th>Reservation Time</th>
+            <td>${hour} ${ampm}</td>
+        </tr>` : ""}
+    </table>
+
+    <h3>Meals Ordered</h3>
+    <table>
+        <tr>
+            <th>Meal</th>
+            <th>Quantity</th>
+            <th>Price</th>
+        </tr>
+        ${mealDetails.replaceAll(
+            /(.+?) × (\d+) = <b>(\d+)\$<\/b>/g,
+            `<tr>
+                <td>$1</td>
+                <td>$2</td>
+                <td>$3$</td>
+            </tr>`
+        )}
+        <tr>
+            <th colspan="2">Total</th>
+            <th>${total}$</th>
+        </tr>
+    </table>
+`;
+
+    document.getElementById("step2").style.display = "none";
+    document.getElementById("summary").style.display = "block";
+}
+
+
+function confirmOrder() {
+    alert("🎉 Order Confirmed!\nThank you for choosing Ran-Shi Restaurant 🍣");
+    location.reload();
+}
+</script>
+
+</body>
+</html>
+
+
+
+
